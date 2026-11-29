@@ -1,6 +1,6 @@
-# Woche 2 – Alle Podcast-Transkripte (Folgen 5–7 + Passiv-Hörschleife, Audio-Coach Pro v4.2)
+# Woche 2 – Alle Podcast-Transkripte (Folgen 5–7 + Passiv-Hörschleife, Audio-Coach Pro v4.3)
 
-> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `3,0s` F0-Echo-Pausen nach jedem spanischen Satz · Bonus: [woche02_passiv_hoerschleife.m4a](./woche02_passiv_hoerschleife.m4a)).
+> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `4,2s` Denk-Pausen + `3,2s` Echo-Pausen nach jedem spanischen Satz · Bonus: [woche02_passiv_hoerschleife.m4a](./woche02_passiv_hoerschleife.m4a)).
 
 ---
 
