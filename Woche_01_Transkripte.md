@@ -1,4 +1,4 @@
-# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v4.5)
+# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2))
 
 > Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Bonus: [woche01_passiv_hoerschleife.m4a](./woche01_passiv_hoerschleife.m4a)).
 

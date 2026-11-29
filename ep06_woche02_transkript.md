@@ -1,7 +1,7 @@
-# Folge 6 – Transkript (Audio-Coach Pro v4.5: In der Tapas-Bar – Gefallen & Bestellen)
+# Folge 6 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): In der Tapas-Bar – Gefallen & Bestellen)
 
 > **Audio-Datei:** [ep06_woche02_tapas_gustar.m4a](./ep06_woche02_tapas_gustar.m4a)  
-> **Format:** Audio-Coach Pro v4.5 · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 

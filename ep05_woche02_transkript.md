@@ -1,7 +1,7 @@
-# Folge 5 – Transkript (Audio-Coach Pro v4.5: Sein, Ort, Es gibt & Abend-Party)
+# Folge 5 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Sein, Ort, Es gibt & Abend-Party)
 
 > **Audio-Datei:** [ep05_woche02_ser_estar_hay.m4a](./ep05_woche02_ser_estar_hay.m4a)  
-> **Format:** Audio-Coach Pro v4.5 · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 

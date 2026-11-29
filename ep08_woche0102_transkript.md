@@ -1,7 +1,7 @@
-# Bonus-Trainer (Woche 1+2) – Transkript (Audio-Coach Pro v4.5: Pimsleur-Umbau-Mix & Fluency-Boost)
+# Bonus-Trainer (Woche 1+2) – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Pimsleur-Umbau-Mix & Fluency-Boost)
 
 > **Audio-Datei:** [ep08_woche0102_umbau_trainer.m4a](./ep08_woche0102_umbau_trainer.m4a)  
-> **Format:** Audio-Coach Pro v4.5 · `1,0×` Studio-Tempo · 100 % bekannter Stoff aus Woche 1+2 · `G4→B4` Doppelton vor jeder Denkpause + `2,8–6,8s` Repair-Pause danach + Dialog im Fluency-Boost (`1,00× → 1,10×`)
+> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · 100 % bekannter Stoff aus Woche 1+2 · `G4→B4` Doppelton vor jeder Denkpause + `2,8–6,8s` Repair-Pause danach + Dialog im Fluency-Boost (`1,00× → 1,10×`)
 
 ---
 
