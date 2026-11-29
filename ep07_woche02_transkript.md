@@ -1,21 +1,42 @@
-# Folge 7 – Transkript (Woche 2: Zahlen 11–100, Wochentage & echte Alltags-Reaktionen)
+# Folge 7 – Transkript (Audio-Coach Pro v4.1: Wochentage, Preise & Alltags-Reaktionen)
 
-> **Audio-Datei:** [ep07_woche02_zahlen_wochentage.m4a](./ep07_woche02_zahlen_wochentage.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep07_woche02_zahlen_wochentage.m4a](./ep07_woche02_zahlen_wochentage.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Block 1 – Zahlen (`-enta`-Eselsbrücke) & Wochentage (5 Planeten)
-- *Quince, veinticuatro, treinta y cinco, cincuenta y tres, ochenta, cien.*
-- *El lunes, el martes, el miércoles, el jueves, el viernes, el sábado, el domingo.*
-- *Los lunes trabajo desde casa, y los sábados hago deporte.*
+---
 
-### Block 2 – 8 echte Alltags-Reaktionen
-- *¡¿En serio?! ¡No me digas!* — Im Ernst?! Sag bloß!
-- *¡Qué pena! ¡Claro que sí!* — Wie schade! Na klar!
-- *Me da igual. Depende. ¡Qué guay! ¡Venga, vamos!* — Mir egal. Kommt drauf an. Wie cool! Komm, los!
+## Warm-up aus Folge 6 *(20s Spaced Retrieval)*
+- *¡La cuenta, por favor!* · *¡Otro vino tinto, por favor!*
 
-### Abschluss-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Female:** *¿Qué haces los lunes y los miércoles?*
-- **Male:** *Los lunes trabajo desde casa, pero los miércoles hago deporte. ¿Y tú?*
-- **Female:** *El viernes voy a un restaurante nuevo. El menú cuesta veinticinco euros.*
-- **Male:** *¡¿En serio?! ¡Qué guay! ¿Comemos a las ocho o a las nueve?*
-- **Female:** *Me da igual. Depende de ti.*
-- **Male:** *¡Claro que sí! ¡Venga, vamos a las ocho!*
+## Teil 1 – Wochentage & Back-Chaining für Preise
+1. *El lunes, el martes, el miércoles, el jueves, el viernes, el sábado, el domingo.*
+2. *Los lunes trabajo desde casa.* — Montags arbeite ich von zu Hause aus.
+3. **Back-Chaining:** *Veinticinco euros.* → *Cuesta veinticinco euros.* → *El menú cuesta veinticinco euros.*
+
+> **Active Recall:** *Los lunes trabajo desde casa.* · *El menú cuesta veinticinco euros.*
+
+---
+
+## Teil 2 – Echte Alltags-Reaktionen
+1. *¡¿En serio?! ¡Qué guay!* — Im Ernst?! Wie cool!
+2. *Me da igual. Depende de ti.* — Mir ist es egal. Es hängt von dir ab.
+3. *¡Claro que sí! ¡Venga, vamos a las ocho!* — Na klar! Komm, gehen wir um acht Uhr!
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede:** *¿Qué haces los lunes y los miércoles?*  
+  `Wort-für-Wort:` *Was machst-du die Montage und die Mittwoche?*
+- **Orus:** *Los lunes trabajo desde casa, pero los miércoles hago deporte. ¿Y tú?*  
+  `Wort-für-Wort:` *Die Montage arbeite-ich von-Start Zuhause, aber die Mittwoche mache-ich Sport. Und du?*
+- **Aoede:** *El viernes voy a un restaurante nuevo. El menú cuesta veinticinco euros.*  
+  `Wort-für-Wort:` *Der Freitag gehe-ich zu einem Restaurant neuen. Das Menü kostet fünfundzwanzig Euro.*
+- **Orus:** *¡¿En serio?! ¡Qué guay! ¿Comemos a las ocho o a las nueve?*  
+  `Wort-für-Wort:` *In Ernst?! Wie cool! Essen-wir zu den acht oder zu den neun?*
+- **Aoede:** *Me da igual. Depende de ti.*  
+  `Wort-für-Wort:` *Mir gibt gleich. Hängt-ab von dir.*
+- **Orus:** *¡Claro que sí! ¡Venga, vamos a las ocho!*  
+  `Wort-für-Wort:` *Klar dass ja! Komm, gehen-wir zu den acht!*

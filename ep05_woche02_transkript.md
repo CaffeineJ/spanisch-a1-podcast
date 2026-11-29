@@ -1,20 +1,38 @@
-# Folge 5 – Transkript (Woche 2: Das große Dreieck `ser`, `estar`, `hay` & Bedeutungs-Wechsler)
+# Folge 5 – Transkript (Audio-Coach Pro v4.1: Sein, Ort, Es gibt & Abend-Party)
 
-> **Audio-Datei:** [ep05_woche02_ser_estar_hay.m4a](./ep05_woche02_ser_estar_hay.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep05_woche02_ser_estar_hay.m4a](./ep05_woche02_ser_estar_hay.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Block 1 – Das 3-Fragen-Dreieck (`ser / estar / hay`)
-- *Soy alemán y soy ingeniero.* — Essenz / Ausweis (`ser` ← *esse/sedere*).
-- *Estoy en Múnich y hoy estoy un poco cansado.* — GPS-Ort / Zustand (`estar` ← *stare/status*).
-- *Aquí hay tres bares muy buenos.* — Existenz / unbestimmt (`hay`).
-- *¿Dónde **está** el bar? ¿Dónde **es** la fiesta?* — Ort = `estar`, Event = `ser`!
+---
 
-### Block 2 – Die Bedeutungs-Wechsler
-- *Es listo* (er ist schlau) ↔ *Está listo* (er ist fertig/bereit).
-- *Es rico* (er ist reich) ↔ *¡Esta paella está riquísima!* (mega lecker!).
-- *Es aburrido* (langweilig) ↔ *Está aburrido* (ihm ist langweilig).
+## Warm-up aus Folge 4 *(20s Spaced Retrieval)*
+- *Tengo frío, pero hoy hace sol.* · *¡Ya voy!*
 
-### Abschluss-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Female:** *¡Hola! ¿Dónde está el hotel? ¿Hay un restaurante cerca?*
-- **Male:** *El hotel está en el centro, y en esta calle hay dos restaurantes muy buenos.*
-- **Female:** *¡Qué bien! ¿Y dónde es la fiesta esta noche?*
-- **Male:** *La fiesta es en el bar Sol. Yo ya estoy listo, ¡y la comida allí está riquísima!*
+## Teil 1 – Das 3-Fragen-Dreieck (`ser / estar / hay`)
+1. *Soy alemán y soy ingeniero.* — Identität/Ausweis (`ser`).
+2. *Estoy en Múnich.* — GPS-Standort/Zustand (`estar`).
+3. *Aquí hay tres bares muy buenos.* — Existenz/es gibt (`hay`).
+
+> **Active Recall:** *Estoy en Múnich.* · *Aquí hay tres bares muy buenos.*
+
+---
+
+## Teil 2 – Event vs. Ort (Back-Chaining) & Bedeutungs-Wechsler
+1. *¿Dónde **está** el bar?* — Fester Ort = `estar`.
+2. **Back-Chaining:** *Esta noche.* → *La fiesta esta noche.* → *¿Dónde **es** la fiesta esta noche?* *(Event = `ser`!)*
+3. *Yo ya estoy listo.* (Ich bin schon bereit.) · *La comida está riquísima.* (Das Essen ist megalecker!)
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede:** *¡Hola! ¿Dónde está el hotel? ¿Hay un restaurante cerca?*  
+  `Wort-für-Wort:` *Hallo! Wo befindet-sich das Hotel? Gibt-es ein Restaurant nahe?*
+- **Orus:** *El hotel está en el centro, y en esta calle hay dos restaurantes muy buenos.*  
+  `Wort-für-Wort:` *Das Hotel befindet-sich im Zentrum, und in dieser Straße gibt-es zwei Restaurants sehr gute.*
+- **Aoede:** *¡Qué bien! ¿Y dónde es la fiesta esta noche?*  
+  `Wort-für-Wort:` *Wie gut! Und wo findet-statt die Party diese Nacht?*
+- **Orus:** *La fiesta es en el bar Sol. Yo ya estoy listo, ¡y la comida allí está riquísima!*  
+  `Wort-für-Wort:` *Die Party findet-statt in der Bar Sol. Ich schon bin bereit, und das Essen dort ist megalecker!*

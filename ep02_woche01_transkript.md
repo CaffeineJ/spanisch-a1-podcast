@@ -1,22 +1,37 @@
-# Folge 2 – Transkript (Typische Spanisch-Fallen, Geschlechts-Zwillinge & „No, no…“)
+# Folge 2 – Transkript (Audio-Coach Pro v4.1: Foto, Herkunft, Alter & doppeltes Nein)
 
-> **Audio-Datei:** [ep02_woche01_fehlerfallen.m4a](./ep02_woche01_fehlerfallen.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep02_woche01_fehlerfallen.m4a](./ep02_woche01_fehlerfallen.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Block 1 – Die 3 Klassiker
-- *La foto es muy bonita.* — Das Foto ist sehr schön. *(Kurzform von `la fotografía`!)*
-- *Soy de Alemania y tengo cincuenta y tres años.* — Ich bin aus Deutschland und bin 53 Jahre alt.
+---
 
-### Block 2 – `-aje` & Geschlechts-Zwillinge
-- *El viaje es corto, pero el mensaje es muy útil.* — Die Reise ist kurz, aber die Nachricht ist sehr nützlich.
-- *El puerto es grande. La puerta está abierta.* — Der Hafen ist groß. Die Tür ist offen.
-- *(el mañana = Zukunft · la mañana = Morgen · el agua fría → las aguas)*
+## Warm-up aus Folge 1 *(20s Spaced Retrieval)*
+- *Soy ingeniero.* · *Trabajo desde casa.*
 
-### Block 3 – Doppeltes `No, no…` & `¿Qué?` vs. `¿Cuál?`
-- *¿Hablas francés? – **No, no** hablo francés. Hablo español.*
-- *¿**Qué** bolso prefieres? ¿**Cuál** es tu número de teléfono?*
+## Teil 1 – Back-Chaining, Lego-Aufbau & Active Recall *(`la foto`, Herkunft & Alter)*
+1. *La foto.* → *La foto es muy bonita.* *(weiblich, weil Kurzform von `la fotografía`!)*
+2. *Soy de Alemania.* — Ich bin aus Deutschland.
+3. **Back-Chaining:** *Años.* → *Cincuenta y tres años.* → *Tengo cincuenta y tres años.* *(wörtl. „ich habe 53 Jahre“; Zehner ab 30 auf `-enta`!)*
 
-### Abschluss-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Aoede:** *¡Hola! ¿Tienes alguna duda con el español?*
-- **Charon:** *Sí, un poco. ¿Se dice el foto o la foto?*
-- **Aoede:** *Se dice la foto, porque viene de fotografía. ¿Y vives en Hamburgo?*
-- **Charon:** *No, no vivo en Hamburgo. Vivo en Múnich. ¡Muchas gracias, esto es muy útil!*
+> **Active Recall:** *La foto.* · *Tengo cincuenta y tres años.*
+
+---
+
+## Teil 2 – Doppeltes Nein & geführte Dialog-Vorschau
+1. *No, no hablo francés.* — Nein, ich spreche kein Französisch.
+2. *No, no vivo en Hamburgo.* → *Vivo en Múnich.*
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede:** *¡Hola! La foto es muy bonita. ¿Eres de Alemania?*  
+  `Wort-für-Wort:` *Hallo! Die Foto ist sehr schön. Bist-du von Deutschland?*
+- **Orus:** *Sí, soy de Alemania y tengo cincuenta y tres años.*  
+  `Wort-für-Wort:` *Ja, bin von Deutschland und habe fünfzig und drei Jahre.*
+- **Aoede:** *¡Qué bien! ¿Vives en Hamburgo?*  
+  `Wort-für-Wort:` *Wie gut! Wohnst-du in Hamburg?*
+- **Orus:** *No, no vivo en Hamburgo. Vivo en Múnich.*  
+  `Wort-für-Wort:` *Nein, nicht wohne-ich in Hamburg. Wohne in München.*

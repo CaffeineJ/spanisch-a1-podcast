@@ -1,26 +1,41 @@
-# Folge 4 – Transkript (Die Basis-Verben im Alltag: `tener`, `hacer`, `ser`, `estar`, `llevar` & `ponerse`)
+# Folge 4 – Transkript (Audio-Coach Pro v4.1: Kälte, Wetter, Essen & `¡Ya voy!`)
 
-> **Audio-Datei:** [ep04_woche01_basisverben.m4a](./ep04_woche01_basisverben.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep04_woche01_basisverben.m4a](./ep04_woche01_basisverben.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Block 1 – Mensch vs. Wetter (`tener` vs. `hacer`)
-- *Tengo frío, pero hoy hace sol.* — Mir ist kalt, aber heute scheint die Sonne.
-- *Tengo que trabajar desde casa, pero mañana hago deporte.* — Ich muss von zu Hause arbeiten, aber morgen mache ich Sport.
-- *¡Eso tiene sentido! Tienes razón.* — Das hat Sinn! Du hast recht.
+---
 
-### Block 2 – Wann NICHT `tener` oder `hacer`?
-- *He comido pescado.* — Ich habe Fisch gegessen. *(Vergangenheit = `haber`, nie `tener`!)*
-- *Llevo gafas y llevo el papel.* — Ich trage eine Brille und habe das Papier dabei. *(Anhaben/dabei = `llevar`!)*
-- *No pasa nada si cometes un error.* — Macht nichts, wenn du einen Fehler machst. *(`cometer un error`!)*
-- *Enciende la luz. Apaga la luz, por favor.* — Mach das Licht an / aus.
+## Warm-up aus Folge 3 *(20s Spaced Retrieval)*
+- *El senderismo.* · *Te echo una mano.*
 
-### Block 3 – „Werden“ & Richtungs-Kompass (`ir a`, `ponerse`, `¡Ya voy!`)
-- *Voy a tomar un descanso.* — Ich werde eine Pause machen.
-- *Me pongo nervioso.* — Ich werde nervös.
-- *¡Ya voy!* — Ich komme gleich! *(wörtl. „Ich gehe schon!“)*
+## Teil 1 – Lego-Aufbau & Active Recall *(Mensch vs. Wetter & Vergangenheit)*
+1. *Tengo frío.* → *Hoy hace sol.* → *Tengo frío, pero hoy hace sol.*
+2. *He comido pescado.* — Ich habe Fisch gegessen. *(Vergangenheit immer mit `haber`, nie `tener`!)*
 
-### Abschluss-Dialog *(erst langsam, dann normales Tempo!)*
-- **Female:** *¡Hola! ¿Tienes frío hoy? En Múnich hace mucho frío.*
-- **Male:** *Sí, tengo un poco de frío, pero hace sol. Ya he comido pescado y ahora voy a tomar un descanso.*
-- **Female:** *¡Eso tiene sentido! ¿Llevas gafas hoy?*
-- **Male:** *Sí, siempre llevo gafas para trabajar. ¡Enciende la luz, por favor!*
-- **Female:** *¡Claro! ¡Ya voy!*
+> **Active Recall:** *Tengo frío.* · *He comido pescado.*
+
+---
+
+## Teil 2 – Back-Chaining, Brille tragen & `¡Ya voy!`
+1. *Llevo gafas.* — Ich trage eine Brille. *(Anhaben/tragen = `llevar`)*
+2. **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.*
+3. *¡Ya voy!* — Ich komme gleich! *(wörtl. „Ich gehe schon!“)*
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede:** *¡Hola! ¿Tienes frío hoy?*  
+  `Wort-für-Wort:` *Hallo! Hast-du Kälte heute?*
+- **Orus:** *Sí, tengo un poco de frío, pero hoy hace sol.*  
+  `Wort-für-Wort:` *Ja, habe ein wenig von Kälte, aber heute macht Sonne.*
+- **Aoede:** *¿Ya has comido pescado?*  
+  `Wort-für-Wort:` *Schon hast-du gegessen Fisch?*
+- **Orus:** *Sí, he comido pescado y ahora voy a tomar un descanso.*  
+  `Wort-für-Wort:` *Ja, habe gegessen Fisch und jetzt gehe zu nehmen eine Pause.*
+- **Aoede:** *¡Qué bien! ¿Llevas gafas? ¡Enciende la luz, por favor!*  
+  `Wort-für-Wort:` *Wie gut! Trägst-du Brille? Mach-an das Licht, für Gefallen!*
+- **Orus:** *Sí, siempre llevo gafas. ¡Claro, ya voy!*  
+  `Wort-für-Wort:` *Ja, immer trage-ich Brille. Klar, schon gehe-ich!*

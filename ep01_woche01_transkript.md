@@ -1,31 +1,34 @@
-# Folge 1 – Transkript (Woche 1: 1 → 2 → 3-Satz-Hör-Leiter)
+# Folge 1 – Transkript (Audio-Coach Pro v4.1: Vorstellen, Homeoffice & Klangregel `e`)
 
 > **Audio-Datei:** [ep01_woche01_hoerleiter.m4a](./ep01_woche01_hoerleiter.m4a)  
-> **So nutzt du es:** **Runde 1** ohne Text hören → **Runde 2** hier **mitlesen** *(Ohr-Auge-Kopplung!)* → **Runde 3** ohne Text + laut mitsprechen!
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
-## Stufe 1 – Einzel-Sätze *(~75 % Tempo, 3,4 Sek. Echo-Pause)*
-1. *Hola, me llamo Christian y soy ingeniero.* — Hallo, ich heiße Christian und ich bin Ingenieur.
-2. *Vivo en Múnich y trabajo **desde** casa.* — Ich wohne in München und arbeite von zu Hause aus.
-3. *Hablo alemán **e** inglés, y aprendo español.* — Ich spreche Deutsch und Englisch, und ich lerne Spanisch.
-4. ***Los problemas** son grandes, pero trabajamos mucho.* — Die Probleme sind groß, aber wir arbeiten viel.
-5. *¿**Tienes** un papel y **las luces**?* — Hast du ein Papier und die Lichter?
-6. *Hoy comemos **pescado**. **¡Buen provecho!*** — Heute essen wir Fisch. Guten Appetit!
+## Teil 1 – Back-Chaining, Lego-Aufbau & Active Recall *(Vorstellen & Homeoffice)*
+1. *Soy ingeniero.* — Ich bin Ingenieur. *(kein `un` vor Berufen!)*
+2. *Me llamo Christian.* — Ich heiße Christian.
+3. *Hola, me llamo Christian y soy ingeniero.* — Hallo, ich heiße Christian und bin Ingenieur.
+4. **Back-Chaining:** *Desde casa.* → *Trabajo desde casa.* → *Vivo en Múnich y trabajo desde casa.* *(Merk-Turbo: `desde` = `de` + `s`tart!)*
 
-> **Merk-Turbo:** `desde` = **`de` + `s`tart** (Startpunkt) · **¡Buen provecho!** = **„Guten Nutzen / wohl bekomm's!“** *(Nomen ← lat. `profectus`)* vs. **¡Que aproveche!** *(Verb: „Möge es gut bekommen!“)*
+> **Active Recall:** *Soy ingeniero.* · *Trabajo desde casa.*
 
 ---
 
-## Stufe 2 – 2er-Päckchen *(~75 % Tempo, 3,4 Sek. Echo-Pause)*
-1. *Tengo **cincuenta y tres años** y soy ingeniero. Trabajo **para** una farmacéutica **desde** casa.*
-2. *Hablo alemán **e** inglés, pero **no vivo** en Madrid. Vivo en Múnich y **hago deporte en las montañas**.*
-3. ***Busco** el papel, pero no lo **encuentro**. ¿**Tienes** tú el papel?*
+## Teil 2 – Klangregel `y → e` & geführte Dialog-Vorschau
+1. *Alemán **e** inglés.* → *Hablo alemán **e** inglés.* → *Hablo alemán **e** inglés, y aprendo español.*
 
 ---
 
-## Stufe 3 – Mini-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Aoede:** *¡Hola! ¿Qué tal? ¿Trabajas hoy **desde** casa?*
-- **Charon:** *¡Hola! Muy bien, gracias. Sí, hoy trabajo **desde** casa y después hago deporte en las montañas.*
-- **Aoede:** *¡Qué bien! ¿Comemos **pescado** hoy?*
-- **Charon:** *¡Claro que sí! **¡Buen provecho!***
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede:** *¡Hola! ¿Qué tal? ¿Cómo te llamas?*  
+  `Wort-für-Wort:` *Hallo! Wie-so? Wie dich nennst-du?*
+- **Orus:** *Hola, me llamo Christian y soy ingeniero.*  
+  `Wort-für-Wort:` *Hallo, mich nenne-ich Christian und bin Ingenieur.*
+- **Aoede:** *¡Qué bien! ¿Trabajas desde casa hoy?*  
+  `Wort-für-Wort:` *Wie gut! Arbeitest-du von-Start Zuhause heute?*
+- **Orus:** *Sí, vivo en Múnich y trabajo desde casa. Hablo alemán e inglés, y aprendo español.*  
+  `Wort-für-Wort:` *Ja, wohne-ich in München und arbeite von-Start Zuhause. Spreche Deutsch und Englisch, und lerne Spanisch.*

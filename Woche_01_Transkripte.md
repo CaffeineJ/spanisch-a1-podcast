@@ -1,113 +1,68 @@
-# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4)
+# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v4.1)
 
-> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen (Ohr-Auge-Kopplung!).
-
-
----
-
-## Folge 1 – Transkript (Woche 1: 1 → 2 → 3-Satz-Hör-Leiter)
-
-> **Audio-Datei:** [ep01_woche01_hoerleiter.m4a](./ep01_woche01_hoerleiter.m4a)  
-> **So nutzt du es:** **Runde 1** ohne Text hören → **Runde 2** hier **mitlesen** *(Ohr-Auge-Kopplung!)* → **Runde 3** ohne Text + laut mitsprechen!
+> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Bonus: [woche01_passiv_hoerschleife.m4a](./woche01_passiv_hoerschleife.m4a)).
 
 ---
 
-## Stufe 1 – Einzel-Sätze *(~75 % Tempo, 3,4 Sek. Echo-Pause)*
-1. *Hola, me llamo Christian y soy ingeniero.* — Hallo, ich heiße Christian und ich bin Ingenieur.
-2. *Vivo en Múnich y trabajo **desde** casa.* — Ich wohne in München und arbeite von zu Hause aus.
-3. *Hablo alemán **e** inglés, y aprendo español.* — Ich spreche Deutsch und Englisch, und ich lerne Spanisch.
-4. ***Los problemas** son grandes, pero trabajamos mucho.* — Die Probleme sind groß, aber wir arbeiten viel.
-5. *¿**Tienes** un papel y **las luces**?* — Hast du ein Papier und die Lichter?
-6. *Hoy comemos **pescado**. **¡Buen provecho!*** — Heute essen wir Fisch. Guten Appetit!
+## Folge 1 – Vorstellen, Homeoffice & Klangregel `e` ([ep01_woche01_hoerleiter.m4a](./ep01_woche01_hoerleiter.m4a))
 
-> **Merk-Turbo:** `desde` = **`de` + `s`tart** (Startpunkt) · **¡Buen provecho!** = **„Guten Nutzen / wohl bekomm's!“** *(Nomen ← lat. `profectus`)* vs. **¡Que aproveche!** *(Verb: „Möge es gut bekommen!“)*
+### Teil 1 & 2 – Lego-Aufbau, Back-Chaining & Active Recall
+- *Soy ingeniero.* · *Me llamo Christian.* · *Hola, me llamo Christian y soy ingeniero.*
+- **Back-Chaining:** *Desde casa.* → *Trabajo desde casa.* → *Vivo en Múnich y trabajo desde casa.*
+- *Alemán **e** inglés.* → *Hablo alemán **e** inglés, y aprendo español.*
 
----
-
-## Stufe 2 – 2er-Päckchen *(~75 % Tempo, 3,4 Sek. Echo-Pause)*
-1. *Tengo **cincuenta y tres años** y soy ingeniero. Trabajo **para** una farmacéutica **desde** casa.*
-2. *Hablo alemán **e** inglés, pero **no vivo** en Madrid. Vivo en Múnich y **hago deporte en las montañas**.*
-3. ***Busco** el papel, pero no lo **encuentro**. ¿**Tienes** tú el papel?*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+- **Aoede:** *¡Hola! ¿Qué tal? ¿Cómo te llamas?* (`Hallo! Wie-so? Wie dich nennst-du?`)
+- **Orus:** *Hola, me llamo Christian y soy ingeniero.* (`Hallo, mich nenne-ich Christian und bin Ingenieur.`)
+- **Aoede:** *¡Qué bien! ¿Trabajas desde casa hoy?* (`Wie gut! Arbeitest-du von-Start Zuhause heute?`)
+- **Orus:** *Sí, vivo en Múnich y trabajo desde casa. Hablo alemán e inglés, y aprendo español.* (`Ja, wohne-ich in München und arbeite von-Start Zuhause. Spreche Deutsch und Englisch, und lerne Spanisch.`)
 
 ---
 
-## Stufe 3 – Mini-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Aoede:** *¡Hola! ¿Qué tal? ¿Trabajas hoy **desde** casa?*
-- **Charon:** *¡Hola! Muy bien, gracias. Sí, hoy trabajo **desde** casa y después hago deporte en las montañas.*
-- **Aoede:** *¡Qué bien! ¿Comemos **pescado** hoy?*
-- **Charon:** *¡Claro que sí! **¡Buen provecho!***
+## Folge 2 – Foto, Herkunft, Alter & doppeltes Nein ([ep02_woche01_fehlerfallen.m4a](./ep02_woche01_fehlerfallen.m4a))
 
+### Warm-up + Teil 1 & 2
+- **Warm-up (Folge 1):** *Soy ingeniero.* · *Trabajo desde casa.*
+- *La foto.* → *La foto es muy bonita.* · *Soy de Alemania.*
+- **Back-Chaining:** *Años.* → *Cincuenta y tres años.* → *Tengo cincuenta y tres años.*
+- *No, no hablo francés.* · *No, no vivo en Hamburgo. Vivo en Múnich.*
 
----
-
-## Folge 2 – Transkript (Typische Spanisch-Fallen, Geschlechts-Zwillinge & „No, no…“)
-
-> **Audio-Datei:** [ep02_woche01_fehlerfallen.m4a](./ep02_woche01_fehlerfallen.m4a) *(nur lokal zum Mitlesen)*
-
-### Block 1 – Die 3 Klassiker
-- *La foto es muy bonita.* — Das Foto ist sehr schön. *(Kurzform von `la fotografía`!)*
-- *Soy de Alemania y tengo cincuenta y tres años.* — Ich bin aus Deutschland und bin 53 Jahre alt.
-
-### Block 2 – `-aje` & Geschlechts-Zwillinge
-- *El viaje es corto, pero el mensaje es muy útil.* — Die Reise ist kurz, aber die Nachricht ist sehr nützlich.
-- *El puerto es grande. La puerta está abierta.* — Der Hafen ist groß. Die Tür ist offen.
-- *(el mañana = Zukunft · la mañana = Morgen · el agua fría → las aguas)*
-
-### Block 3 – Doppeltes `No, no…` & `¿Qué?` vs. `¿Cuál?`
-- *¿Hablas francés? – **No, no** hablo francés. Hablo español.*
-- *¿**Qué** bolso prefieres? ¿**Cuál** es tu número de teléfono?*
-
-### Abschluss-Dialog *(erst ~82 %, dann ~95 %!)*
-- **Aoede:** *¡Hola! ¿Tienes alguna duda con el español?*
-- **Charon:** *Sí, un poco. ¿Se dice el foto o la foto?*
-- **Aoede:** *Se dice la foto, porque viene de fotografía. ¿Y vives en Hamburgo?*
-- **Charon:** *No, no vivo en Hamburgo. Vivo en Múnich. ¡Muchas gracias, esto es muy útil!*
-
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+- **Aoede:** *¡Hola! La foto es muy bonita. ¿Eres de Alemania?* (`Hallo! Die Foto ist sehr schön. Bist-du von Deutschland?`)
+- **Orus:** *Sí, soy de Alemania y tengo cincuenta y tres años.* (`Ja, bin von Deutschland und habe fünfzig und drei Jahre.`)
+- **Aoede:** *¡Qué bien! ¿Vives en Hamburgo?* (`Wie gut! Wohnst-du in Hamburg?`)
+- **Orus:** *No, no vivo en Hamburgo. Vivo en Múnich.* (`Nein, nicht wohne-ich in Hamburg. Wohne in München.`)
 
 ---
 
-## Folge 3 – Transkript (Kennenlernen im Sprachkurs – Herkunft, Wandern & Tapas)
+## Folge 3 – Kennenlernen im Sprachkurs – Wandern & Tapas ([ep03_woche01_kennenlernen.m4a](./ep03_woche01_kennenlernen.m4a))
 
-> **Audio-Datei:** [ep03_woche01_kennenlernen.m4a](./ep03_woche01_kennenlernen.m4a) *(nur lokal zum Mitlesen)*
+### Warm-up + Teil 1 & 2
+- **Warm-up (Folge 2):** *La foto es muy bonita.* · *Tengo cincuenta y tres años.*
+- *El pasatiempo.* · *El senderismo.* · **Back-Chaining:** *Mi español.* → *Mejorar mi español.* → *Quiero mejorar mi español.*
+- *Te echo una mano.* · *Podemos tapear el sábado.*
 
-### Schlüssel-Wörter *(langsam mit Echo-Pause)*
-- *El pasatiempo* (Hobby, wörtl. „Zeit-Vertreiber“) · *El senderismo* (Wandern)
-- *Quiero mejorar mi español. Por eso estudio mucho.* (Ich will mein Spanisch verbessern. Deshalb lerne ich viel.)
-- *Podemos tapear el sábado. Te echo una mano.* (Wir können am Samstag Tapas essen gehen. Ich helfe dir / „werfe dir eine Hand“.)
-
-### Dialog Sofía & Lukas *(erst ~82 %, dann ~95 %!)*
-- **Sofía:** *¡Hola a todo el mundo! Me llamo Sofía y soy de Valencia. Trabajo como profesora de español.*
-- **Lukas:** *¡Encantado, Sofía! Soy Lukas y soy de Múnich. Trabajo en una empresa alemana y viajo una vez al mes a España.*
-- **Sofía:** *¡Qué bien! ¿Por qué quieres mejorar tu castellano? ¿Cuál es tu pasatiempo favorito?*
-- **Lukas:** *Porque tengo amigos en España. Por eso estudio español. Me gusta mucho el senderismo en las montañas.*
-- **Sofía:** *¡Estupendo! Es un placer conocerte. Si necesitas ayuda, siempre te echo una mano. ¡Y un sábado vamos a tapear!*
-
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+- **Aoede (Sofía):** *¡Hola! Me llamo Sofía y soy de Valencia.* (`Hallo! Mich nenne-ich Sofía und bin von Valencia.`)
+- **Orus (Lukas):** *¡Encantado, Sofía! Soy Lukas y soy de Múnich.* (`Erfreut, Sofía! Bin Lukas und bin von München.`)
+- **Aoede (Sofía):** *¿Por qué estudias español? ¿Cuál es tu pasatiempo favorito?* (`Für was studierst-du Spanisch? Welches ist dein Zeit-Vertreiber liebster?`)
+- **Orus (Lukas):** *Quiero mejorar mi español. Me gusta mucho el senderismo.* (`Will verbessern mein Spanisch. Mir gefällt sehr das Wandern.`)
+- **Aoede (Sofía):** *¡Estupendo! Siempre te echo una mano. ¡El sábado podemos tapear!* (`Wunderbar! Immer dir werfe-ich eine Hand. Der Samstag können-wir tapas-essen!`)
+- **Orus (Lukas):** *¡Muchas gracias!* (`Viele Danke!`)
 
 ---
 
-## Folge 4 – Transkript (Die Basis-Verben im Alltag: `tener`, `hacer`, `ser`, `estar`, `llevar` & `ponerse`)
+## Folge 4 – Kälte, Wetter, Essen & `¡Ya voy!` ([ep04_woche01_basisverben.m4a](./ep04_woche01_basisverben.m4a))
 
-> **Audio-Datei:** [ep04_woche01_basisverben.m4a](./ep04_woche01_basisverben.m4a) *(nur lokal zum Mitlesen)*
+### Warm-up + Teil 1 & 2
+- **Warm-up (Folge 3):** *El senderismo.* · *Te echo una mano.*
+- *Tengo frío.* · *Hoy hace sol.* · *Tengo frío, pero hoy hace sol.* · *He comido pescado.*
+- *Llevo gafas.* · **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.* · *¡Ya voy!*
 
-### Block 1 – Mensch vs. Wetter (`tener` vs. `hacer`)
-- *Tengo frío, pero hoy hace sol.* — Mir ist kalt, aber heute scheint die Sonne.
-- *Tengo que trabajar desde casa, pero mañana hago deporte.* — Ich muss von zu Hause arbeiten, aber morgen mache ich Sport.
-- *¡Eso tiene sentido! Tienes razón.* — Das hat Sinn! Du hast recht.
-
-### Block 2 – Wann NICHT `tener` oder `hacer`?
-- *He comido pescado.* — Ich habe Fisch gegessen. *(Vergangenheit = `haber`, nie `tener`!)*
-- *Llevo gafas y llevo el papel.* — Ich trage eine Brille und habe das Papier dabei. *(Anhaben/dabei = `llevar`!)*
-- *No pasa nada si cometes un error.* — Macht nichts, wenn du einen Fehler machst. *(`cometer un error`!)*
-- *Enciende la luz. Apaga la luz, por favor.* — Mach das Licht an / aus.
-
-### Block 3 – „Werden“ & Richtungs-Kompass (`ir a`, `ponerse`, `¡Ya voy!`)
-- *Voy a tomar un descanso.* — Ich werde eine Pause machen.
-- *Me pongo nervioso.* — Ich werde nervös.
-- *¡Ya voy!* — Ich komme gleich! *(wörtl. „Ich gehe schon!“)*
-
-### Abschluss-Dialog *(erst langsam, dann normales Tempo!)*
-- **Female:** *¡Hola! ¿Tienes frío hoy? En Múnich hace mucho frío.*
-- **Male:** *Sí, tengo un poco de frío, pero hace sol. Ya he comido pescado y ahora voy a tomar un descanso.*
-- **Female:** *¡Eso tiene sentido! ¿Llevas gafas hoy?*
-- **Male:** *Sí, siempre llevo gafas para trabajar. ¡Enciende la luz, por favor!*
-- **Female:** *¡Claro! ¡Ya voy!*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+- **Aoede:** *¡Hola! ¿Tienes frío hoy?* (`Hallo! Hast-du Kälte heute?`)
+- **Orus:** *Sí, tengo un poco de frío, pero hoy hace sol.* (`Ja, habe ein wenig von Kälte, aber heute macht Sonne.`)
+- **Aoede:** *¿Ya has comido pescado?* (`Schon hast-du gegessen Fisch?`)
+- **Orus:** *Sí, he comido pescado y ahora voy a tomar un descanso.* (`Ja, habe gegessen Fisch und jetzt gehe zu nehmen eine Pause.`)
+- **Aoede:** *¡Qué bien! ¿Llevas gafas? ¡Enciende la luz, por favor!* (`Wie gut! Trägst-du Brille? Mach-an das Licht, für Gefallen!`)
+- **Orus:** *Sí, siempre llevo gafas. ¡Claro, ya voy!* (`Ja, immer trage-ich Brille. Klar, schon gehe-ich!`)

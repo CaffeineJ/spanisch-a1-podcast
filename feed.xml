@@ -5,7 +5,7 @@
     <link>https://caffeinej.github.io/spanisch-a1-podcast</link>
     <atom:link href="https://caffeinej.github.io/spanisch-a1-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es</language>
-    <description>Maßgeschneiderte Spanisch-A1-Hörübungen mit gestuftem Tempo (langsam → normal), extra langen Echo-Pausen zum Nachsprechen und natürlichen Dialogen.</description>
+    <description>Audio-Coach Pro v4: Reines Deutsch &amp; reines Muttersprachler-Spanisch im durchgehend ruhigen Anfänger-Tempo (0,82×), Lego-Aufbau, Active Recall und 3,8s Echo-Pausen.</description>
     <itunes:author>Spanisch A1 Coach</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:image href="https://caffeinej.github.io/spanisch-a1-podcast/cover.jpg"/>
@@ -34,14 +34,14 @@
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
-      <title>Folge 3: Kennenlernen im Sprachkurs – Herkunft, Wandern &amp; Tapas</title>
-      <description>Studio-Edition (langsam → normal + 3,4s Echo-Pausen): Kennenlern-Dialog zwischen Sofía aus Valencia &amp; Lukas aus München – inkl. senderismo, tapear &amp; echar una mano.</description>
-      <pubDate>Sat, 28 Nov 2026 07:15:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep03_woche01_kennenlernen.m4a" length="2212753" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep03-woche01-kennenlernen-studio-v2</guid>
+      <title>Folge 3 (Audio-Coach Pro): Kennenlernen im Sprachkurs – Wandern &amp; Tapas</title>
+      <description>Audio-Coach Pro v4.1 (reines Deutsch + reines Spanisch, 0,82× + 3,8s Echo-Pausen): Warm-up aus Folge 2, Back-Chaining für „mein Spanisch verbessern“, Helfen &amp; Tapas + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:15:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep03_woche01_kennenlernen.m4a?v=4" length="3522285" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep03-woche01-pro-v4</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
-      <itunes:duration>03:16</itunes:duration>
+      <itunes:duration>07:37</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
@@ -53,6 +53,17 @@
       <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
       <itunes:duration>03:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
+      <title>Folge 1 (Audio-Coach Pro): Vorstellen, Homeoffice &amp; Klangregel e</title>
+      <description>Audio-Coach Pro v4.1 (reines Deutsch + reines Spanisch, 0,82× + 3,8s Echo-Pausen): Back-Chaining &amp; Lego-Aufbau für Beruf ohne „ein“, „von-Start Zuhause“, Und-Klangregel vor I-Laut + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:05:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep01_woche01_hoerleiter.m4a?v=4" length="3937358" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep01-woche01-pro-v4</guid>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:duration>09:43</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

@@ -1,15 +1,41 @@
-# Folge 3 – Transkript (Kennenlernen im Sprachkurs – Herkunft, Wandern & Tapas)
+# Folge 3 – Transkript (Audio-Coach Pro v4.1: Kennenlernen im Sprachkurs – Wandern & Tapas)
 
-> **Audio-Datei:** [ep03_woche01_kennenlernen.m4a](./ep03_woche01_kennenlernen.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep03_woche01_kennenlernen.m4a](./ep03_woche01_kennenlernen.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Schlüssel-Wörter *(langsam mit Echo-Pause)*
-- *El pasatiempo* (Hobby, wörtl. „Zeit-Vertreiber“) · *El senderismo* (Wandern)
-- *Quiero mejorar mi español. Por eso estudio mucho.* (Ich will mein Spanisch verbessern. Deshalb lerne ich viel.)
-- *Podemos tapear el sábado. Te echo una mano.* (Wir können am Samstag Tapas essen gehen. Ich helfe dir / „werfe dir eine Hand“.)
+---
 
-### Dialog Sofía & Lukas *(erst ~82 %, dann ~95 %!)*
-- **Sofía:** *¡Hola a todo el mundo! Me llamo Sofía y soy de Valencia. Trabajo como profesora de español.*
-- **Lukas:** *¡Encantado, Sofía! Soy Lukas y soy de Múnich. Trabajo en una empresa alemana y viajo una vez al mes a España.*
-- **Sofía:** *¡Qué bien! ¿Por qué quieres mejorar tu castellano? ¿Cuál es tu pasatiempo favorito?*
-- **Lukas:** *Porque tengo amigos en España. Por eso estudio español. Me gusta mucho el senderismo en las montañas.*
-- **Sofía:** *¡Estupendo! Es un placer conocerte. Si necesitas ayuda, siempre te echo una mano. ¡Y un sábado vamos a tapear!*
+## Warm-up aus Folge 2 *(20s Spaced Retrieval)*
+- *La foto es muy bonita.* · *Tengo cincuenta y tres años.*
+
+## Teil 1 – Back-Chaining, Lego-Aufbau & Active Recall *(Hobby, Wandern & Lern-Grund)*
+1. *El pasatiempo.* — Das Hobby. *(wörtl. „der Zeit-Vertreiber“)*
+2. *El senderismo.* — Das Wandern. *(von `el sendero`, der Pfad)*
+3. **Back-Chaining:** *Mi español.* → *Mejorar mi español.* → *Quiero mejorar mi español.*
+
+> **Active Recall:** *El pasatiempo.* · *El senderismo.*
+
+---
+
+## Teil 2 – Helfen, Tapas & geführte Dialog-Vorschau
+1. *Te echo una mano.* — Ich helfe dir. *(wörtl. „Ich werfe dir eine Hand“)*
+2. *Podemos tapear el sábado.* — Wir können am Samstag Tapas essen gehen.
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+
+- **Aoede (Sofía):** *¡Hola! Me llamo Sofía y soy de Valencia.*  
+  `Wort-für-Wort:` *Hallo! Mich nenne-ich Sofía und bin von Valencia.*
+- **Orus (Lukas):** *¡Encantado, Sofía! Soy Lukas y soy de Múnich.*  
+  `Wort-für-Wort:` *Erfreut, Sofía! Bin Lukas und bin von München.*
+- **Aoede (Sofía):** *¿Por qué estudias español? ¿Cuál es tu pasatiempo favorito?*  
+  `Wort-für-Wort:` *Für was studierst-du Spanisch? Welches ist dein Zeit-Vertreiber liebster?*
+- **Orus (Lukas):** *Quiero mejorar mi español. Me gusta mucho el senderismo.*  
+  `Wort-für-Wort:` *Will verbessern mein Spanisch. Mir gefällt sehr das Wandern.*
+- **Aoede (Sofía):** *¡Estupendo! Siempre te echo una mano. ¡El sábado podemos tapear!*  
+  `Wort-für-Wort:` *Wunderbar! Immer dir werfe-ich eine Hand. Der Samstag können-wir tapas-essen!*
+- **Orus (Lukas):** *¡Muchas gracias!*  
+  `Wort-für-Wort:` *Viele Danke!*

@@ -1,21 +1,40 @@
-# Folge 6 – Transkript (Woche 2: In der Tapas-Bar – `gustar`, `querer`, `preferir` & Bestellen)
+# Folge 6 – Transkript (Audio-Coach Pro v4.1: In der Tapas-Bar – Gefallen & Bestellen)
 
-> **Audio-Datei:** [ep06_woche02_tapas_gustar.m4a](./ep06_woche02_tapas_gustar.m4a) *(nur lokal zum Mitlesen)*
+> **Audio-Datei:** [ep06_woche02_tapas_gustar.m4a](./ep06_woche02_tapas_gustar.m4a)  
+> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
-### Block 1 – `gustar` (Wort-für-Wort: „Mir gefällt …“)
-- *A mí me gusta el vino tinto. ¡A mí también!* — Mir gefällt der Rotwein (Singular → `gusta`). Mir auch! *(bei `gustar` immer `¡A mí también!`, nie `yo también`!)*
-- *Nos gustan mucho las tapas.* — Uns gefallen die Tapas sehr (Plural → `gustan`).
-- *¿A ti te gusta el café con leche?* — Magst du Milchkaffee?
+---
 
-### Block 2 – Bestellen wie ein Einheimischer
-- *Quiero una tortilla y prefiero agua con gas.* — `querer` & `preferir` (`e → ie`!).
-- *¿Me pones una cerveza, por favor?* — Gibst/machst du mir ein Bier, bitte?
-- *Otro café, por favor. ¡La cuenta, por favor!* — Noch einen Kaffee (nie *un otro*!). Die Rechnung, bitte!
+## Warm-up aus Folge 5 *(20s Spaced Retrieval)*
+- *¿Dónde está el bar?* · *¿Dónde es la fiesta esta noche?*
 
-### Abschluss-Dialog in der Tapas-Bar *(erst ~82 %, dann ~95 %!)*
-- **Female:** *¡Buenas tardes! ¿Qué van a tomar?*
-- **Male:** *Hola. Para mí, una cerveza y un agua con gas, por favor. A mí me gustan mucho las tapas.*
-- **Female:** *¿Quieren una tortilla o prefieren patatas bravas?*
-- **Male:** *Queremos una tortilla y unas patatas bravas. ¡Ah, y otro vino tinto, por favor!*
-- **Female:** *¡Perfecto! ¡Buen provecho!*
-- **Male:** *¡Muchas gracias! Y luego, ¿me das la cuenta, por favor?*
+## Teil 1 – Back-Chaining für `gustar` & `¡A mí también!`
+1. **Back-Chaining:** *El vino tinto.* → *Me gusta el vino tinto.* → *A mí me gusta el vino tinto. ¡A mí también!*
+2. *Nos gustan mucho las tapas.* — Uns gefallen die Tapas sehr (`gustan` wegen Plural!).
+
+> **Active Recall:** *Me gusta el vino tinto.* · *¡A mí también!*
+
+---
+
+## Teil 2 – Bestellen wie ein Einheimischer
+1. *Quiero una tortilla y prefiero agua con gas.*
+2. *Otro vino tinto, por favor. ¡La cuenta, por favor!* *(nie `un otro`!)*
+
+---
+
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+> **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst als Gast antworten — **Orus** bestätigt!
+
+- **Aoede:** *¡Buenas tardes! ¿Qué van a tomar?*  
+  `Wort-für-Wort:` *Gute Nachmittage! Was gehen-Sie zu nehmen?*
+- **Orus:** *Hola. Para mí, una cerveza y un agua con gas, por favor.*  
+  `Wort-für-Wort:` *Hallo. Für mich, ein Bier und ein Wasser mit Gas, für Gefallen.*
+- **Aoede:** *¿Quieren una tortilla o prefieren patatas bravas?*  
+  `Wort-für-Wort:` *Wollen-Sie ein Omelett oder bevorzugen-Sie Kartoffeln scharfe?*
+- **Orus:** *Queremos una tortilla y unas patatas bravas. ¡Ah, y otro vino tinto, por favor!*  
+  `Wort-für-Wort:` *Wollen-wir ein Omelett und einige Kartoffeln scharfe. Ah, und weiteren Wein roten, für Gefallen!*
+- **Aoede:** *¡Perfecto! ¡Buen provecho!*  
+  `Wort-für-Wort:` *Perfekt! Guten Nutzen!*
+- **Orus:** *¡Muchas gracias! Y luego, ¿me das la cuenta, por favor?*  
+  `Wort-für-Wort:` *Viele Danke! Und später, mir gibst-du die Rechnung, für Gefallen?*
