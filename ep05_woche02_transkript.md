@@ -1,7 +1,7 @@
-# Folge 5 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Sein, Ort, Es gibt & Abend-Party)
+# Folge 5 – Transkript (Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Sein, Ort, Es gibt & Abend-Party)
 
 > **Audio-Datei:** [ep05_woche02_ser_estar_hay.m4a](./ep05_woche02_ser_estar_hay.m4a)  
-> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -13,14 +13,14 @@
 2. *Estoy en Múnich.* — GPS-Standort/Zustand (`estar`).
 3. *Aquí hay tres bares muy buenos.* — Existenz/es gibt (`hay`).
 
-> **Active Recall:** *Estoy en Múnich.* · *Aquí hay tres bares muy buenos.*
+> **Active Recall:** *Estoy en Múnich.* · *Aquí hay tres bares muy buenos.* · *Soy ingeniero y hoy estoy en Múnich.*
 
 ---
 
 ## Teil 2 – Event vs. Ort (Back-Chaining) & Bedeutungs-Wechsler
 1. *¿Dónde **está** el bar?* — Fester Ort = `estar`.
 2. **Back-Chaining:** *Esta noche.* → *La fiesta esta noche.* → *¿Dónde **es** la fiesta esta noche?* *(Event = `ser`!)*
-3. *Yo ya estoy listo.* (Ich bin schon bereit.) · *La comida está riquísima.* (Das Essen ist megalecker!)
+3. *Yo ya estoy listo. La comida está riquísima.* — Ich bin schon bereit. Das Essen ist megalecker!
 
 ---
 

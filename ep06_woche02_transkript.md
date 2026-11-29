@@ -1,7 +1,7 @@
-# Folge 6 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): In der Tapas-Bar – Gefallen & Bestellen)
+# Folge 6 – Transkript (Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): In der Tapas-Bar – Gefallen & Bestellen)
 
 > **Audio-Datei:** [ep06_woche02_tapas_gustar.m4a](./ep06_woche02_tapas_gustar.m4a)  
-> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -12,7 +12,7 @@
 1. **Back-Chaining:** *El vino tinto.* → *Me gusta el vino tinto.* → *A mí me gusta el vino tinto. ¡A mí también!*
 2. *Nos gustan mucho las tapas.* — Uns gefallen die Tapas sehr (`gustan` wegen Plural!).
 
-> **Active Recall:** *Me gusta el vino tinto.* · *¡A mí también!*
+> **Active Recall:** *Me gusta el vino tinto.* · *¡A mí también!* · *Me gusta mucho el vino tinto y nos gustan las tapas.*
 
 ---
 

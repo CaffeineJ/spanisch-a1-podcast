@@ -1,7 +1,7 @@
-# Folge 4 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Kälte, Wetter, Essen & `¡Ya voy!`)
+# Folge 4 – Transkript (Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Kälte, Wetter, Essen & `¡Ya voy!`)
 
 > **Audio-Datei:** [ep04_woche01_basisverben.m4a](./ep04_woche01_basisverben.m4a)  
-> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -20,6 +20,7 @@
 1. *Llevo gafas.* — Ich trage eine Brille. *(Anhaben/tragen = `llevar`)*
 2. **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.*
 3. *¡Ya voy!* — Ich komme gleich! *(wörtl. „Ich gehe schon!“)*
+4. **Kombi-Check:** *Siempre llevo gafas y hoy hace sol.* — Ich trage immer eine Brille, und heute scheint die Sonne.
 
 ---
 

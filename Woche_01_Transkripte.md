@@ -1,4 +1,4 @@
-# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2))
+# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2))
 
 > Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Bonus: [woche01_passiv_hoerschleife.m4a](./woche01_passiv_hoerschleife.m4a)).
 
@@ -7,13 +7,13 @@
 ## Folge 1 – Vorstellen, Homeoffice & Klangregel `e` ([ep01_woche01_hoerleiter.m4a](./ep01_woche01_hoerleiter.m4a))
 
 ### Teil 1 & 2 – Lego-Aufbau, Back-Chaining & Active Recall
-- *Soy ingeniero.* · *Me llamo Christian.* · *Hola, me llamo Christian y soy ingeniero.*
+- *Soy ingeniero.* · *Me llamo Lukas.* · *Hola, me llamo Lukas y soy ingeniero.*
 - **Back-Chaining:** *Desde casa.* → *Trabajo desde casa.* → *Vivo en Múnich y trabajo desde casa.*
-- *Alemán **e** inglés.* → *Hablo alemán **e** inglés, y aprendo español.*
+- *Alemán **e** inglés.* → *Hablo alemán **e** inglés, y aprendo español.* · *Trabajo desde casa y aprendo español.*
 
 ### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! ¿Qué tal? ¿Cómo te llamas?* (`Hallo! Wie-so? Wie dich nennst-du?`)
-- **Orus:** *Hola, me llamo Christian y soy ingeniero.* (`Hallo, mich nenne-ich Christian und bin Ingenieur.`)
+- **Orus:** *Hola, me llamo Lukas y soy ingeniero.* (`Hallo, mich nenne-ich Lukas und bin Ingenieur.`)
 - **Aoede:** *¡Qué bien! ¿Trabajas desde casa hoy?* (`Wie gut! Arbeitest-du von-Start Zuhause heute?`)
 - **Orus:** *Sí, vivo en Múnich y trabajo desde casa. Hablo alemán e inglés, y aprendo español.* (`Ja, wohne-ich in München und arbeite von-Start Zuhause. Spreche Deutsch und Englisch, und lerne Spanisch.`)
 
@@ -25,7 +25,7 @@
 - **Warm-up (Folge 1):** *Soy ingeniero.* · *Trabajo desde casa.*
 - *La foto.* → *La foto es muy bonita.* · *Soy de Alemania.*
 - **Back-Chaining:** *Años.* → *Cincuenta y tres años.* → *Tengo cincuenta y tres años.*
-- *No, no hablo francés.* · *No, no vivo en Hamburgo. Vivo en Múnich.*
+- *No, no hablo francés.* · *No, no hablo francés, hablo alemán e inglés.* · *No, no vivo en Hamburgo. Vivo en Múnich.*
 
 ### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! La foto es muy bonita. ¿Eres de Alemania?* (`Hallo! Die Foto ist sehr schön. Bist-du von Deutschland?`)
@@ -39,8 +39,8 @@
 
 ### Warm-up + Teil 1 & 2
 - **Warm-up (Folge 2):** *La foto es muy bonita.* · *Tengo cincuenta y tres años.*
-- *El pasatiempo.* · *El senderismo.* · **Back-Chaining:** *Mi español.* → *Mejorar mi español.* → *Quiero mejorar mi español.*
-- *Te echo una mano.* · *Podemos tapear el sábado.*
+- *El pasatiempo.* · *El senderismo.* · **Back-Chaining:** *Mi español.* → *Mejorar mi español.* → *Quiero mejorar mi español.* · *Me gusta mucho el senderismo y quiero mejorar mi español.*
+- *Te echo una mano.* · *Podemos tapear el sábado.* · *Podemos tapear el sábado y siempre te echo una mano.*
 
 ### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede (Sofía):** *¡Hola! Me llamo Sofía y soy de Valencia.* (`Hallo! Mich nenne-ich Sofía und bin von Valencia.`)
@@ -57,7 +57,7 @@
 ### Warm-up + Teil 1 & 2
 - **Warm-up (Folge 3):** *El senderismo.* · *Te echo una mano.*
 - *Tengo frío.* · *Hoy hace sol.* · *Tengo frío, pero hoy hace sol.* · *He comido pescado.*
-- *Llevo gafas.* · **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.* · *¡Ya voy!*
+- *Llevo gafas.* · **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.* · *¡Ya voy!* · *Siempre llevo gafas y hoy hace sol.*
 
 ### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! ¿Tienes frío hoy?* (`Hallo! Hast-du Kälte heute?`)

@@ -1,7 +1,7 @@
-# Folge 7 – Transkript (Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Wochentage, Preise & Alltags-Reaktionen)
+# Folge 7 – Transkript (Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2): Wochentage, Preise & Alltags-Reaktionen)
 
 > **Audio-Datei:** [ep07_woche02_zahlen_wochentage.m4a](./ep07_woche02_zahlen_wochentage.m4a)  
-> **Format:** Audio-Coach Pro v5.0 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v5.1 (Echter Pimsleur-Takt 5s → 30s → 90s → Teil 2) · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -19,7 +19,7 @@
 
 ## Teil 2 – Echte Alltags-Reaktionen
 1. *¡¿En serio?! ¡Qué guay!* — Im Ernst?! Wie cool!
-2. *Me da igual. Depende de ti.* — Mir ist es egal. Es hängt von dir ab.
+2. *Me da igual. Depende de ti.* → *Me da igual. ¡Venga, vamos a las ocho!* — Mir ist es egal. Komm, gehen wir um acht Uhr!
 3. *¡Claro que sí! ¡Venga, vamos a las ocho!* — Na klar! Komm, gehen wir um acht Uhr!
 
 ---
