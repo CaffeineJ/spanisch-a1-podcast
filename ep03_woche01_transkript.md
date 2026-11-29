@@ -1,7 +1,7 @@
-# Folge 3 – Transkript (Audio-Coach Pro v4.1: Kennenlernen im Sprachkurs – Wandern & Tapas)
+# Folge 3 – Transkript (Audio-Coach Pro v4.2: Kennenlernen im Sprachkurs – Wandern & Tapas)
 
 > **Audio-Datei:** [ep03_woche01_kennenlernen.m4a](./ep03_woche01_kennenlernen.m4a)  
-> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.2 · `1,0×` Studio-Tempo · `3,0s` F0-Echo-Pausen nach jedem spanischen Satz · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -23,9 +23,9 @@
 
 ---
 
-## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,5s` Pause!) selbst laut antworten — **Orus** bestätigt!
 
 - **Aoede (Sofía):** *¡Hola! Me llamo Sofía y soy de Valencia.*  
   `Wort-für-Wort:` *Hallo! Mich nenne-ich Sofía und bin von Valencia.*

@@ -1,7 +1,7 @@
-# Folge 1 – Transkript (Audio-Coach Pro v4.1: Vorstellen, Homeoffice & Klangregel `e`)
+# Folge 1 – Transkript (Audio-Coach Pro v4.2: Vorstellen, Homeoffice & Klangregel `e`)
 
 > **Audio-Datei:** [ep01_woche01_hoerleiter.m4a](./ep01_woche01_hoerleiter.m4a)  
-> **Format:** Audio-Coach Pro v4.1 · `0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.2 · `1,0×` Studio-Tempo · `3,0s` F0-Echo-Pausen nach jedem spanischen Satz · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -20,9 +20,9 @@
 
 ---
 
-## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`4,0s` Pause!) selbst laut antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,5s` Pause!) selbst laut antworten — **Orus** bestätigt!
 
 - **Aoede:** *¡Hola! ¿Qué tal? ¿Cómo te llamas?*  
   `Wort-für-Wort:` *Hallo! Wie-so? Wie dich nennst-du?*

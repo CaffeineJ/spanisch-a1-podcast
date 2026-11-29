@@ -1,6 +1,6 @@
-# Woche 2 – Alle Podcast-Transkripte (Folgen 5–7 + Passiv-Hörschleife, Audio-Coach Pro v4.1)
+# Woche 2 – Alle Podcast-Transkripte (Folgen 5–7 + Passiv-Hörschleife, Audio-Coach Pro v4.2)
 
-> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Bonus: [woche02_passiv_hoerschleife.m4a](./woche02_passiv_hoerschleife.m4a)).
+> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `3,0s` F0-Echo-Pausen nach jedem spanischen Satz · Bonus: [woche02_passiv_hoerschleife.m4a](./woche02_passiv_hoerschleife.m4a)).
 
 ---
 
@@ -12,7 +12,7 @@
 - *¿Dónde está el bar?* · **Back-Chaining:** *Esta noche.* → *La fiesta esta noche.* → *¿Dónde es la fiesta esta noche?*
 - *Yo ya estoy listo.* · *La comida está riquísima.*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! ¿Dónde está el hotel? ¿Hay un restaurante cerca?* (`Hallo! Wo befindet-sich das Hotel? Gibt-es ein Restaurant nahe?`)
 - **Orus:** *El hotel está en el centro, y en esta calle hay dos restaurantes muy buenos.* (`Das Hotel befindet-sich im Zentrum, und in dieser Straße gibt-es zwei Restaurants sehr gute.`)
 - **Aoede:** *¡Qué bien! ¿Y dónde es la fiesta esta noche?* (`Wie gut! Und wo findet-statt die Party diese Nacht?`)
@@ -27,7 +27,7 @@
 - **Back-Chaining:** *El vino tinto.* → *Me gusta el vino tinto.* → *A mí me gusta el vino tinto. ¡A mí también!*
 - *Nos gustan mucho las tapas.* · *Quiero una tortilla y prefiero agua con gas.* · *Otro vino tinto, por favor. ¡La cuenta, por favor!*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Buenas tardes! ¿Qué van a tomar?* (`Gute Nachmittage! Was gehen-Sie zu nehmen?`)
 - **Orus:** *Hola. Para mí, una cerveza y un agua con gas, por favor.* (`Hallo. Für mich, ein Bier und ein Wasser mit Gas, für Gefallen.`)
 - **Aoede:** *¿Quieren una tortilla o prefieren patatas bravas?* (`Wollen-Sie ein Omelett oder bevorzugen-Sie Kartoffeln scharfe?`)
@@ -45,7 +45,7 @@
 - **Back-Chaining:** *Veinticinco euros.* → *Cuesta veinticinco euros.* → *El menú cuesta veinticinco euros.*
 - *¡¿En serio?! ¡Qué guay!* · *Me da igual. Depende de ti.* · *¡Claro que sí! ¡Venga, vamos a las ocho!*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¿Qué haces los lunes y los miércoles?* (`Was machst-du die Montage und die Mittwoche?`)
 - **Orus:** *Los lunes trabajo desde casa, pero los miércoles hago deporte. ¿Y tú?* (`Die Montage arbeite-ich von-Start Zuhause, aber die Mittwoche mache-ich Sport. Und du?`)
 - **Aoede:** *El viernes voy a un restaurante nuevo. El menú cuesta veinticinco euros.* (`Der Freitag gehe-ich zu einem Restaurant neuen. Das Menü kostet fünfundzwanzig Euro.`)

@@ -1,6 +1,6 @@
-# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v4.1)
+# Woche 1 – Alle Podcast-Transkripte (Folgen 1–4 + Passiv-Hörschleife, Audio-Coach Pro v4.2)
 
-> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`0,82×` durchgehend ruhig · `3,8s` Echo-Pausen · Bonus: [woche01_passiv_hoerschleife.m4a](./woche01_passiv_hoerschleife.m4a)).
+> Alle Einzel-Transkripte dieser Woche gebündelt zum Mitlesen + **Birkenbihl Wort-für-Wort-Dekodierung** (`1,0×` Studio-Tempo · `3,0s` F0-Echo-Pausen nach jedem spanischen Satz · Bonus: [woche01_passiv_hoerschleife.m4a](./woche01_passiv_hoerschleife.m4a)).
 
 ---
 
@@ -11,7 +11,7 @@
 - **Back-Chaining:** *Desde casa.* → *Trabajo desde casa.* → *Vivo en Múnich y trabajo desde casa.*
 - *Alemán **e** inglés.* → *Hablo alemán **e** inglés, y aprendo español.*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! ¿Qué tal? ¿Cómo te llamas?* (`Hallo! Wie-so? Wie dich nennst-du?`)
 - **Orus:** *Hola, me llamo Christian y soy ingeniero.* (`Hallo, mich nenne-ich Christian und bin Ingenieur.`)
 - **Aoede:** *¡Qué bien! ¿Trabajas desde casa hoy?* (`Wie gut! Arbeitest-du von-Start Zuhause heute?`)
@@ -27,7 +27,7 @@
 - **Back-Chaining:** *Años.* → *Cincuenta y tres años.* → *Tengo cincuenta y tres años.*
 - *No, no hablo francés.* · *No, no vivo en Hamburgo. Vivo en Múnich.*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! La foto es muy bonita. ¿Eres de Alemania?* (`Hallo! Die Foto ist sehr schön. Bist-du von Deutschland?`)
 - **Orus:** *Sí, soy de Alemania y tengo cincuenta y tres años.* (`Ja, bin von Deutschland und habe fünfzig und drei Jahre.`)
 - **Aoede:** *¡Qué bien! ¿Vives en Hamburgo?* (`Wie gut! Wohnst-du in Hamburg?`)
@@ -42,7 +42,7 @@
 - *El pasatiempo.* · *El senderismo.* · **Back-Chaining:** *Mi español.* → *Mejorar mi español.* → *Quiero mejorar mi español.*
 - *Te echo una mano.* · *Podemos tapear el sábado.*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede (Sofía):** *¡Hola! Me llamo Sofía y soy de Valencia.* (`Hallo! Mich nenne-ich Sofía und bin von Valencia.`)
 - **Orus (Lukas):** *¡Encantado, Sofía! Soy Lukas y soy de Múnich.* (`Erfreut, Sofía! Bin Lukas und bin von München.`)
 - **Aoede (Sofía):** *¿Por qué estudias español? ¿Cuál es tu pasatiempo favorito?* (`Für was studierst-du Spanisch? Welches ist dein Zeit-Vertreiber liebster?`)
@@ -59,7 +59,7 @@
 - *Tengo frío.* · *Hoy hace sol.* · *Tengo frío, pero hoy hace sol.* · *He comido pescado.*
 - *Llevo gafas.* · **Back-Chaining:** *Un descanso.* → *Tomar un descanso.* → *Voy a tomar un descanso.* · *¡Ya voy!*
 
-### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 0,82×)*
+### Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 - **Aoede:** *¡Hola! ¿Tienes frío hoy?* (`Hallo! Hast-du Kälte heute?`)
 - **Orus:** *Sí, tengo un poco de frío, pero hoy hace sol.* (`Ja, habe ein wenig von Kälte, aber heute macht Sonne.`)
 - **Aoede:** *¿Ya has comido pescado?* (`Schon hast-du gegessen Fisch?`)
