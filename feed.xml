@@ -5,7 +5,7 @@
     <link>https://caffeinej.github.io/spanisch-a1-podcast</link>
     <atom:link href="https://caffeinej.github.io/spanisch-a1-podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <language>es</language>
-    <description>Audio-Coach Pro v4.3: Reines Deutsch &amp; reines Muttersprachler-Spanisch im ruhigen Studio-Tempo (1,0×), Lego-Aufbau, Active Recall und 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz.</description>
+    <description>Audio-Coach Pro v4.4: Reines Deutsch &amp; reines Muttersprachler-Spanisch im ruhigen Studio-Tempo (1,0×), Lego-Aufbau, Active Recall und dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton).</description>
     <itunes:author>Spanisch A1 Coach</itunes:author>
     <itunes:type>serial</itunes:type>
     <itunes:image href="https://caffeinej.github.io/spanisch-a1-podcast/cover.jpg"/>
@@ -14,9 +14,9 @@
     <item>
       <title>Bonus Woche 2: Passiv-Hörschleife (100 % Spanisch – Dialoge 5–7)</title>
       <description>Birkenbihl-Hörschleife (1,0× ruhiges Studio-Tempo, 100 % reines Muttersprachler-Spanisch ohne Deutsch): Alle 3 Dialoge aus Woche 2 zum entspannten Hintergrund-Hören.</description>
-      <pubDate>Sun, 29 Nov 2026 07:38:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/woche02_passiv_hoerschleife.m4a?v=43" length="1051843" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-woche02-passiv-loop-v43</guid>
+      <pubDate>Sun, 29 Nov 2026 07:39:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/woche02_passiv_hoerschleife.m4a?v=44" length="1051847" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-woche02-passiv-loop-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>20</itunes:episode>
       <itunes:duration>01:29</itunes:duration>
@@ -25,9 +25,9 @@
     <item>
       <title>Bonus Woche 1: Passiv-Hörschleife (100 % Spanisch – Dialoge 1–4)</title>
       <description>Birkenbihl-Hörschleife (1,0× ruhiges Studio-Tempo, 100 % reines Muttersprachler-Spanisch ohne Deutsch): Alle 4 Dialoge aus Woche 1 zum entspannten Hintergrund-Hören.</description>
-      <pubDate>Sun, 29 Nov 2026 07:24:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/woche01_passiv_hoerschleife.m4a?v=43" length="996047" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-woche01-passiv-loop-v43</guid>
+      <pubDate>Sun, 29 Nov 2026 07:25:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/woche01_passiv_hoerschleife.m4a?v=44" length="996045" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-woche01-passiv-loop-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>10</itunes:episode>
       <itunes:duration>01:26</itunes:duration>
@@ -35,79 +35,79 @@
     </item>
     <item>
       <title>Folge 7 (Audio-Coach Pro): Wochentage, Preise &amp; Alltags-Reaktionen</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 6, Back-Chaining für Preise, die 7 Wochentage &amp; echte spanische Reaktionen + interaktiver Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:36:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep07_woche02_zahlen_wochentage.m4a?v=43" length="3813508" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep07-woche02-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 6, Back-Chaining für Preise, die 7 Wochentage &amp; echte spanische Reaktionen + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:37:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep07_woche02_zahlen_wochentage.m4a?v=44" length="3761501" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep07-woche02-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>7</itunes:episode>
-      <itunes:duration>06:09</itunes:duration>
+      <itunes:duration>07:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 6 (Audio-Coach Pro): In der Tapas-Bar – Gefallen &amp; Bestellen</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 5, Back-Chaining für „Mir gefällt Rotwein“, „Mir auch!“, Bestellen &amp; Rechnung + Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:31:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep06_woche02_tapas_gustar.m4a?v=43" length="3062125" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep06-woche02-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 5, Back-Chaining für „Mir gefällt Rotwein“, „Mir auch!“, Bestellen &amp; Rechnung + Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:32:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep06_woche02_tapas_gustar.m4a?v=44" length="3027218" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep06-woche02-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>6</itunes:episode>
-      <itunes:duration>05:07</itunes:duration>
+      <itunes:duration>05:49</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 5 (Audio-Coach Pro): Sein, Ort, Es gibt &amp; Abend-Party</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 4, Back-Chaining für Event-Frage, das Dreieck aus Identität, Standort &amp; Existenz + interaktiver Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:26:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep05_woche02_ser_estar_hay.m4a?v=43" length="3124354" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep05-woche02-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 4, Back-Chaining für Event-Frage, das Dreieck aus Identität, Standort &amp; Existenz + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:27:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep05_woche02_ser_estar_hay.m4a?v=44" length="3095754" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep05-woche02-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>5</itunes:episode>
-      <itunes:duration>05:17</itunes:duration>
+      <itunes:duration>06:06</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 4 (Audio-Coach Pro): Kälte, Wetter, Essen &amp; „Ich komme gleich!“</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 3, Back-Chaining für „Pause machen“, Mensch vs. Wetter, Vergangenheit &amp; „¡Ya voy!“ + Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:22:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep04_woche01_basisverben.m4a?v=43" length="2836560" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep04-woche01-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 3, Back-Chaining für „Pause machen“, Mensch vs. Wetter, Vergangenheit &amp; „¡Ya voy!“ + Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:23:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep04_woche01_basisverben.m4a?v=44" length="2778642" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep04-woche01-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>4</itunes:episode>
-      <itunes:duration>05:06</itunes:duration>
+      <itunes:duration>05:38</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 3 (Audio-Coach Pro): Kennenlernen im Sprachkurs – Wandern &amp; Tapas</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 2, Back-Chaining für „mein Spanisch verbessern“, Helfen &amp; Tapas + interaktiver Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:17:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep03_woche01_kennenlernen.m4a?v=43" length="3314178" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep03-woche01-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 2, Back-Chaining für „mein Spanisch verbessern“, Helfen &amp; Tapas + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:18:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep03_woche01_kennenlernen.m4a?v=44" length="3118470" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep03-woche01-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>3</itunes:episode>
-      <itunes:duration>05:28</itunes:duration>
+      <itunes:duration>05:55</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 2 (Audio-Coach Pro): Foto, Herkunft, Alter &amp; doppeltes Nein</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Warm-up aus Folge 1, Back-Chaining für Alter (-enta), weibliche Kurzform „la foto“ &amp; doppeltes Nein + Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:12:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep02_woche01_fehlerfallen.m4a?v=43" length="3266949" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep02-woche01-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Warm-up aus Folge 1, Back-Chaining für Alter (-enta), weibliche Kurzform „la foto“ &amp; doppeltes Nein + Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:13:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep02_woche01_fehlerfallen.m4a?v=44" length="3104607" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep02-woche01-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>2</itunes:episode>
-      <itunes:duration>05:15</itunes:duration>
+      <itunes:duration>05:35</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
     <item>
       <title>Folge 1 (Audio-Coach Pro): Vorstellen, Homeoffice &amp; Klangregel e</title>
-      <description>Audio-Coach Pro v4.3 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + 4,2s Denk-Pausen im Warm-up &amp; Test + 3,2s Echo-Pausen nach jedem spanischen Satz): Back-Chaining &amp; Lego-Aufbau für Beruf ohne „ein“, „von-Start Zuhause“, Und-Klangregel vor I-Laut + interaktiver Rollen-Dialog.</description>
-      <pubDate>Sun, 29 Nov 2026 07:07:00 +0000</pubDate>
-      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep01_woche01_hoerleiter.m4a?v=43" length="3708888" type="audio/x-m4a"/>
-      <guid isPermaLink="false">spanisch-a1-ep01-woche01-pro-v43</guid>
+      <description>Audio-Coach Pro v4.4 (reines Deutsch + reines Spanisch, 1,0× ruhiges Studio-Tempo + dynamische Straßen-Pausen (0,9s Umschalt + 2,8–7,0s Echo/Denkpause + sanfter Signalton)): Back-Chaining &amp; Lego-Aufbau für Beruf ohne „ein“, „von-Start Zuhause“, Und-Klangregel vor I-Laut + interaktiver Rollen-Dialog.</description>
+      <pubDate>Sun, 29 Nov 2026 07:08:00 +0000</pubDate>
+      <enclosure url="https://caffeinej.github.io/spanisch-a1-podcast/ep01_woche01_hoerleiter.m4a?v=44" length="3622800" type="audio/x-m4a"/>
+      <guid isPermaLink="false">spanisch-a1-ep01-woche01-pro-v44</guid>
       <itunes:season>1</itunes:season>
       <itunes:episode>1</itunes:episode>
-      <itunes:duration>05:48</itunes:duration>
+      <itunes:duration>06:23</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>

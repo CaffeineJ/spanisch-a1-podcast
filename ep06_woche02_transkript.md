@@ -1,7 +1,7 @@
-# Folge 6 – Transkript (Audio-Coach Pro v4.3: In der Tapas-Bar – Gefallen & Bestellen)
+# Folge 6 – Transkript (Audio-Coach Pro v4.4: In der Tapas-Bar – Gefallen & Bestellen)
 
 > **Audio-Datei:** [ep06_woche02_tapas_gustar.m4a](./ep06_woche02_tapas_gustar.m4a)  
-> **Format:** Audio-Coach Pro v4.3 · `1,0×` Studio-Tempo · `4,2s` Denk-Pausen + `3,2s` Echo-Pausen nach jedem spanischen Satz · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.4 · `1,0×` Studio-Tempo · `0,9s` Umschalt- + `2,8–7,0s` Straßen-Pausen + sanfter Signalton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -24,7 +24,7 @@
 
 ## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8s` Pause!) selbst als Gast antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + Signalton!) selbst als Gast antworten — **Orus** bestätigt!
 
 - **Aoede:** *¡Buenas tardes! ¿Qué van a tomar?*  
   `Wort-für-Wort:` *Gute Nachmittage! Was gehen-Sie zu nehmen?*

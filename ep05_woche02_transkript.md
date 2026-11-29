@@ -1,7 +1,7 @@
-# Folge 5 – Transkript (Audio-Coach Pro v4.3: Sein, Ort, Es gibt & Abend-Party)
+# Folge 5 – Transkript (Audio-Coach Pro v4.4: Sein, Ort, Es gibt & Abend-Party)
 
 > **Audio-Datei:** [ep05_woche02_ser_estar_hay.m4a](./ep05_woche02_ser_estar_hay.m4a)  
-> **Format:** Audio-Coach Pro v4.3 · `1,0×` Studio-Tempo · `4,2s` Denk-Pausen + `3,2s` Echo-Pausen nach jedem spanischen Satz · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.4 · `1,0×` Studio-Tempo · `0,9s` Umschalt- + `2,8–7,0s` Straßen-Pausen + sanfter Signalton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -26,7 +26,7 @@
 
 ## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8s` Pause!) selbst laut antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + Signalton!) selbst laut antworten — **Orus** bestätigt!
 
 - **Aoede:** *¡Hola! ¿Dónde está el hotel? ¿Hay un restaurante cerca?*  
   `Wort-für-Wort:` *Hallo! Wo befindet-sich das Hotel? Gibt-es ein Restaurant nahe?*
