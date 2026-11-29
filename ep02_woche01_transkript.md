@@ -1,7 +1,7 @@
-# Folge 2 – Transkript (Audio-Coach Pro v4.4: Foto, Herkunft, Alter & doppeltes Nein)
+# Folge 2 – Transkript (Audio-Coach Pro v4.5: Foto, Herkunft, Alter & doppeltes Nein)
 
 > **Audio-Datei:** [ep02_woche01_fehlerfallen.m4a](./ep02_woche01_fehlerfallen.m4a)  
-> **Format:** Audio-Coach Pro v4.4 · `1,0×` Studio-Tempo · `0,9s` Umschalt- + `2,8–7,0s` Straßen-Pausen + sanfter Signalton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.5 · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -25,7 +25,7 @@
 
 ## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + Signalton!) selbst laut antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + `G4→B4`-Doppelton → Repair!) selbst laut antworten — **Orus** bestätigt!
 
 - **Aoede:** *¡Hola! La foto es muy bonita. ¿Eres de Alemania?*  
   `Wort-für-Wort:` *Hallo! Die Foto ist sehr schön. Bist-du von Deutschland?*

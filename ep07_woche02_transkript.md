@@ -1,7 +1,7 @@
-# Folge 7 – Transkript (Audio-Coach Pro v4.4: Wochentage, Preise & Alltags-Reaktionen)
+# Folge 7 – Transkript (Audio-Coach Pro v4.5: Wochentage, Preise & Alltags-Reaktionen)
 
 > **Audio-Datei:** [ep07_woche02_zahlen_wochentage.m4a](./ep07_woche02_zahlen_wochentage.m4a)  
-> **Format:** Audio-Coach Pro v4.4 · `1,0×` Studio-Tempo · `0,9s` Umschalt- + `2,8–7,0s` Straßen-Pausen + sanfter Signalton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
+> **Format:** Audio-Coach Pro v4.5 · `1,0×` Studio-Tempo · `2×` Pimsleur-Spiegel + Repair-Pausen + `G4→B4`-Doppelton · Reines Deutsch (`Charon`) & reines Spanisch (`Aoede` & `Orus`)
 
 ---
 
@@ -26,7 +26,7 @@
 
 ## Teil 3 – Reiner Spanisch-Dialog + Rollenspiel *(Aoede & Orus, 1,0×)*
 > **Runde 1:** Ruhig zuhören + **Birkenbihl Wort-für-Wort** mitlesen.  
-> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + Signalton!) selbst laut antworten — **Orus** bestätigt!
+> **Runde 2 (Rollenspiel):** Nach jeder Frage von **Aoede** (`3,8–7,0s` Pause + `G4→B4`-Doppelton → Repair!) selbst laut antworten — **Orus** bestätigt!
 
 - **Aoede:** *¿Qué haces los lunes y los miércoles?*  
   `Wort-für-Wort:` *Was machst-du die Montage und die Mittwoche?*
